@@ -7,6 +7,7 @@ MongoDB
 ```python
 [    
     {
+        "_id": "<MongoDB generated ID>",
         "topic": "<chr: topic in a chapter>",  # example: data structures, data manipulation, OOP, ...         
         "chapter": "<chr: chapter name>", # examples: R, R Shiny, R packaging, CI/CD, ...        
     }
@@ -20,6 +21,7 @@ All topics are unique across the chapters.
 ```python
 [
     {
+        "_id": "<MongoDB generated ID>",
         "text": "<chr: question text>",
         "text_type": "<chr: html, plain text, etc.>",
         "level": "<int: question difficulty, weight>",
@@ -41,6 +43,7 @@ All topics are unique across the chapters.
 ```python
 [
     {
+        "_id": "<MongoDB generated ID>",
         "name": "<chr: quiz name>"
         "workflow": [
             {
